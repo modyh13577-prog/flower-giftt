@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #EBF3F9;
+    background-image: radial-gradient(#CBD5E1 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    text-align: center;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+h1 {
+    color: #6D1A36;
+    font-size: 25px;
+    margin-bottom: 8px;
+    margin-top: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2 {
+    color: #556B5D;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+p {
+    color: #556B5D;
+    font-size: 14px;
+    margin-bottom: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.message {
+    width: 100%;
+    font-size: 14px;
+    max-width: 400px;
+    box-sizing: border-box;
+    padding: 20px;
+    border-radius: 25px;
+    margin: 20 auto;
+    margin-top: -35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #556B5D;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 340px;
+    border-radius: 20px;
+    border: 4px solid #fce4ec;
+    box-shadow: 0 8px 24px rgba(217,130,155,0.35);
+    height: auto;
+}
+a {
+    display: inline-block;
+    transition: 0.3s;
+    background-color: linear-gradiant(135deg, #D9829B, #8E2949);
+    color: #D47A94;
+    padding: 14px 30px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(142, 41, 73, 0.25);
+}
+a:hover {
+    background-color: linear-gradiant(135deg, #C96B86, #6D1A36);
+    box-shadow: 0 8px 22px rgba(109, 26, 54, 0.35);
+    transform: scale(1.1);
+}
+.gift-card {
+background-color: #F8FAFC;
+width: 92%;
+max-width: 450px;
+box-sizing: border-box;
+margin: 40px auto;
+border: 1.5px solid rgba(107, 128, 114, 0.25);
+text-align: center;
+min-height: 75vh;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+padding: 40px 25px;
+border-radius: 30px;
+box-shadow: 0 12px 32px rgba(109, 26, 54, 0.08);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img {
+    border-radius: 15px;
+    animation: floatFlower 3s ease-in-out infinite;
+}
+@keyframes floatFlower {
+    0%, 100% {
+        transform: translateY(0);}
+    50% {
+        transform: translateY(-10px);
+    }
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.gift-card {
+    animation: fadeInUp 0.9s ease-out forwards;
+    transition: transform 0.3s ease; box-shadow: 0.3s;
+}
+.gift-card h1, .gift-card h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.gift-card p {
+    margin-top: -13px;
+    margin-bottom: 7px;
+    line-height: 2.3;
+}
+.gift-card img {
+    margin-top: 18px;
+    margin-bottom: 22px;
+}
